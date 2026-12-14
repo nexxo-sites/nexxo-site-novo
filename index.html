@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nexxo Sites · Sites que marcam presença</title>
+<meta name="claude:search" content="Site institucional de uma agência de criação de sites, em azul-marinho e laranja com uma raposa geométrica como símbolo. Mostra portfólio com três trabalhos, como o site aparece no Google e nas IAs, serviços e processo, com botões de orçamento pelo WhatsApp. Parecido com uma landing page de estúdio web.">
+<meta name="description" content="Sites institucionais, catálogos e landing pages sob medida. Rápidos no celular, prontos para o Google e para as IAs, com orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#0B1A2C">
+<meta property="og:title" content="Nexxo Sites · Sites que marcam presença">
+<meta property="og:description" content="Sites sob medida, rápidos no celular e prontos para vender.">
+<meta property="og:image" content="/og.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Nexxo Sites","url":"https://nexxosites.com.br","email":"contato@nexxosites.com.br","telephone":"+55 38 99899-7129","areaServed":"BR","sameAs":["https://instagram.com/nexxosites"],"description":"Criação de sites institucionais, catálogos e landing pages."}
+</script>
+<style>
+:root{
+  --orange:#D9914A; --orange-hi:#EBA15A; --cream:#F3E6D6; --steel:#2E6690;
+  --navy:#16304F; --deep:#0B1A2C; --ink:#07111F;
+  --text:#F3E6D6; --muted:#A9B4C2; --line:rgba(243,230,214,.12);
+  --r:18px; --pad:clamp(20px,5vw,64px); --max:1200px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--deep);color:var(--text);font:400 16px/1.55 Inter,system-ui,sans-serif;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3,.display{font-family:Archivo,Inter,system-ui,sans-serif;font-stretch:88%;font-weight:850;letter-spacing:-.025em;line-height:.95}
+.eyebrow{font:600 12px/1 Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--orange)}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--orange);color:var(--ink);padding:10px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:8px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:600 15px/1 Inter;transition:transform .25s var(--ease),background .25s,color .25s,border-color .25s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-main{background:var(--orange);color:var(--ink)}
+.btn-main:hover{background:var(--orange-hi);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--cream);transform:translateY(-2px)}
+
+/* topo */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(11,26,44,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Archivo,Inter,system-ui,sans-serif;font-weight:900;font-stretch:100%;letter-spacing:.06em;font-size:18px}
+.brand svg{width:34px;height:34px}
+nav ul{display:none;list-style:none;gap:32px;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--text)}
+.bar .btn{min-height:44px;padding:0 18px;font-size:14px}
+@media(min-width:860px){nav ul{display:flex}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 72px;background:
+  radial-gradient(80% 60% at 85% 20%,rgba(46,102,144,.45),transparent 60%),
+  linear-gradient(180deg,var(--navy) 0%,var(--deep) 78%);overflow:hidden}
+.hero .wrap{display:grid;gap:48px;align-items:center}
+.hero h1{font-size:clamp(54px,13vw,148px);text-transform:uppercase}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{margin-top:24px;max-width:520px;font-size:clamp(17px,2vw,19px);color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-fox{width:min(58vw,400px);justify-self:center;filter:drop-shadow(0 30px 60px rgba(0,0,0,.45))}
+@media(min-width:960px){.hero .wrap{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}.hero h1{font-size:clamp(64px,8vw,124px)}.hero-fox{width:min(32vw,440px)}}
+.scrollhint{position:absolute;left:50%;bottom:22px;translate:-50% 0;width:1px;height:44px;background:linear-gradient(var(--orange),transparent)}
+
+/* faixa */
+.strip{border-block:1px solid var(--line);background:var(--ink);overflow:hidden;white-space:nowrap}
+.strip .track{display:inline-flex;gap:48px;padding:18px 0;animation:roll 34s linear infinite;font-family:Archivo,Inter,system-ui,sans-serif;font-weight:800;font-stretch:90%;text-transform:uppercase;font-size:clamp(18px,2.4vw,24px);letter-spacing:.02em}
+.strip .track span{display:inline-flex;align-items:center;gap:48px}
+.strip .track span::after{content:"";width:8px;height:8px;background:var(--orange);transform:rotate(45deg)}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* seções */
+section.block{padding:clamp(80px,12vw,140px) 0}
+.head{display:grid;gap:16px;margin-bottom:clamp(40px,6vw,64px)}
+.head h2{font-size:clamp(40px,7vw,84px);text-transform:uppercase}
+.head p{color:var(--muted);max-width:560px}
+@media(min-width:900px){.head{grid-template-columns:1fr 1fr;align-items:end}.head p{justify-self:end}}
+
+/* trabalhos */
+.cases{display:grid;gap:28px}
+.case{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:linear-gradient(180deg,rgba(22,48,79,.55),rgba(11,26,44,.6));transition:border-color .3s,transform .4s var(--ease)}
+.case:hover{border-color:rgba(217,145,74,.5);transform:translateY(-4px)}
+.case .shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--ink)}
+.case .shot img.d{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease)}
+.case:hover .shot img.d{transform:scale(1.035)}
+.case .shot img.m{position:absolute;right:5%;bottom:6%;height:80%;width:auto;aspect-ratio:9/19;object-fit:cover;object-position:top;border-radius:16px;border:3px solid #0d1726;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.case .info{padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font:600 11px/1 Inter;letter-spacing:.12em;text-transform:uppercase;padding:8px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.tag.live{color:var(--ink);background:var(--orange);border-color:var(--orange)}
+.tag.warn{color:var(--cream);border-style:dashed;border-color:rgba(243,230,214,.4)}
+.case h3{font-size:clamp(30px,4vw,46px);text-transform:uppercase}
+.points{list-style:none;display:grid;gap:10px;color:var(--muted);font-size:15px}
+.points li{display:flex;gap:12px}
+.points li::before{content:"";flex:none;width:6px;height:6px;margin-top:9px;background:var(--orange);transform:rotate(45deg)}
+.case .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.case .links .btn{min-height:46px;font-size:14px}
+.nx-art{width:100%;height:100%;display:grid;place-items:center;background:
+  radial-gradient(60% 70% at 30% 30%,#2A6BFF 0%,transparent 60%),
+  radial-gradient(60% 70% at 80% 80%,#FF9F1C 0%,transparent 55%),#0046AD}
+.nx-art b{font-family:Archivo,Inter,system-ui,sans-serif;font-weight:900;font-stretch:100%;font-size:clamp(80px,14vw,170px);letter-spacing:-.04em;color:#fff;line-height:1}
+.nx-art small{display:block;text-align:center;font:600 13px/1 Inter;letter-spacing:.2em;color:#fff;opacity:.85;margin-top:8px}
+@media(min-width:900px){
+  .case{grid-template-columns:1.35fr 1fr}
+  .case:nth-child(even){grid-template-columns:1fr 1.35fr}
+  .case:nth-child(even) .shot{order:2}
+  .case .shot{aspect-ratio:auto;min-height:440px}
+}
+
+
+/* encontrado */
+.found{display:grid;gap:40px;align-items:center}
+.found h2{font-size:clamp(40px,7vw,84px);text-transform:uppercase}
+.found h2 em{font-style:normal;color:var(--orange)}
+.found .lead{color:var(--muted);margin-top:18px;max-width:480px}
+.demo{display:grid;gap:14px;font-size:14px}
+.q{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:999px;background:var(--cream);color:var(--ink);font-weight:500}
+.q svg{width:18px;height:18px;flex:none;color:#5b6b7d}
+.q .caret{width:2px;height:18px;background:var(--ink);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.res{padding:18px 20px;border-radius:14px;background:#0F2238;border:1px solid var(--line)}
+.res .url{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}
+.res .url i{width:26px;height:26px;border-radius:50%;background:var(--orange);display:grid;place-items:center}
+.res .url i svg{width:16px;height:16px}
+.res b{display:block;margin-top:8px;font:700 18px/1.25 Inter;color:#8FB8E6}
+.res p{color:var(--muted);margin-top:4px}
+.ai{display:flex;gap:12px;align-items:flex-start;padding:16px 18px;border-radius:14px;border:1px dashed rgba(217,145,74,.5)}
+.ai .dot{flex:none;width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--steel),var(--orange))}
+.ai p{color:var(--text)}
+.ai p span{color:var(--orange);font-weight:600}
+.demo small{color:var(--muted);font-size:12px}
+.feats{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:clamp(40px,6vw,64px)}
+.feat{background:var(--deep);padding:24px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+.feat svg{width:24px;height:24px;color:var(--orange)}
+.feat h3{font:700 17px/1.3 Inter;letter-spacing:0;text-transform:none}
+.feat p{grid-column:2;color:var(--muted);font-size:14px;margin-top:-6px}
+@media(min-width:700px){.feats{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.found{grid-template-columns:1fr 1fr;gap:72px}.feats{grid-template-columns:repeat(3,1fr)}}
+
+/* serviços */
+.services{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.svc{background:var(--deep);padding:28px 24px;display:flex;flex-direction:column;gap:12px;transition:background .3s}
+.svc:hover{background:#0F2238}
+.svc .n{font:600 13px/1 Inter;color:var(--orange);letter-spacing:.1em}
+.svc h3{font-size:30px;text-transform:uppercase;margin-top:auto}
+.svc p{color:var(--muted);font-size:15px}
+@media(min-width:700px){.services{grid-template-columns:1fr 1fr}.svc{min-height:240px;padding:32px 28px}}
+@media(min-width:1080px){.services{grid-template-columns:repeat(4,1fr)}}
+
+/* processo */
+.steps{display:grid;gap:16px;counter-reset:s;list-style:none}
+.step{display:grid;grid-template-columns:auto 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:Archivo,Inter,system-ui,sans-serif;font-weight:900;font-size:clamp(40px,6vw,64px);line-height:.9;color:var(--orange);font-stretch:85%}
+.step h3{font-size:clamp(24px,3vw,32px);text-transform:uppercase}
+.step p{color:var(--muted);margin-top:6px;max-width:520px}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr);gap:0}.step{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--line);padding:0 24px}.step:last-child{border-bottom:0;border-right:1px solid var(--line)}}
+
+/* fechamento */
+.final{position:relative;overflow:hidden;background:var(--orange);color:var(--ink);padding:clamp(80px,12vw,140px) 0}
+.final h2{font-size:clamp(48px,10vw,128px);text-transform:uppercase}
+.final p{margin-top:20px;max-width:520px;font-size:18px;color:#2a1a0b}
+.final .btn-main{background:var(--ink);color:var(--cream);margin-top:32px}
+.final .btn-main:hover{background:var(--navy)}
+.final .bigfox{position:absolute;right:-8%;bottom:-18%;width:min(70vw,620px);opacity:.16;pointer-events:none}
+
+footer{background:var(--ink);padding:48px 0 calc(36px + env(safe-area-inset-bottom));font-size:14px;color:var(--muted)}
+footer .wrap{display:grid;gap:28px}
+footer .cols{display:flex;flex-wrap:wrap;gap:12px 32px}
+footer a:hover{color:var(--text)}
+@media(min-width:800px){footer .wrap{grid-template-columns:1fr auto;align-items:center}}
+
+/* whats flutuante (mobile) */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:var(--ink);box-shadow:0 12px 30px rgba(0,0,0,.4);transition:transform .3s var(--ease),opacity .3s}
+.fab svg{width:26px;height:26px}
+.fab.hide{opacity:0;transform:scale(.6);pointer-events:none}
+
+/* entrada (JS liga) */
+.js [data-in]{opacity:0;transform:translateY(28px)}
+@media (prefers-reduced-motion:reduce){
+  .strip .track{animation:none}
+  .js [data-in]{opacity:1;transform:none}
+  *{transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#trabalhos">Pular para os trabalhos</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="fox" viewBox="0 0 100 100">
+      <polygon class="f" points="8,6 36,32 16,50" fill="#B86E2F"/>
+      <polygon class="f" points="92,6 64,32 84,50" fill="#C9793A"/>
+      <polygon class="f" points="14,14 30,31 19,41" fill="#16304F"/>
+      <polygon class="f" points="86,14 70,31 81,41" fill="#16304F"/>
+      <polygon class="f" points="36,32 64,32 50,60" fill="#C27634"/>
+      <polygon class="f" points="16,50 36,32 50,60" fill="#D9914A"/>
+      <polygon class="f" points="84,50 64,32 50,60" fill="#EBA15A"/>
+      <polygon class="f" points="16,50 50,60 50,94" fill="#F3E6D6"/>
+      <polygon class="f" points="84,50 50,60 50,94" fill="#E4D3BE"/>
+      <polygon class="f" points="29,47 41,52 32,55" fill="#0B1A2C"/>
+      <polygon class="f" points="71,47 59,52 68,55" fill="#0B1A2C"/>
+      <polygon class="f" points="43,85 57,85 50,94" fill="#0B1A2C"/>
+    </symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+  </defs>
+</svg>
+
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#" aria-label="Nexxo Sites, início"><svg aria-hidden="true"><use href="#fox"/></svg>NEXXO</a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="#trabalhos">Trabalhos</a></li>
+      <li><a href="#encontrado">Google e IAs</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#processo">Como funciona</a></li>
+    </ul></nav>
+    <a class="btn btn-main" data-wa href="#"><svg aria-hidden="true"><use href="#wa"/></svg>Orçamento</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" data-in>Nexxo Sites · criação de sites</div>
+      <h1 id="h1" style="margin-top:20px">
+        <span class="line"><span>Sites que</span></span>
+        <span class="line"><span>marcam</span></span>
+        <span class="line"><span><em>presença.</em></span></span>
+      </h1>
+      <p data-in>Sob medida para a sua empresa. Rápido no celular, encontrado no Google e nas IAs, com o cliente chegando direto no seu WhatsApp.</p>
+      <div class="ctas" data-in>
+        <a class="btn btn-main" data-wa href="#"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
+        <a class="btn btn-ghost" href="#trabalhos">Ver trabalhos</a>
+      </div>
+    </div>
+    <svg class="hero-fox" id="heroFox" viewBox="0 0 100 100" role="img" aria-label="Raposa, símbolo da Nexxo"></svg>
+  </div>
+  <span class="scrollhint" aria-hidden="true"></span>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track">
+  <span>Institucional</span><span>Catálogo</span><span>Landing page</span><span>Google Maps</span><span>WhatsApp</span><span>Pronto pras IAs</span><span>Domínio próprio</span>
+  <span>Institucional</span><span>Catálogo</span><span>Landing page</span><span>Google Maps</span><span>WhatsApp</span><span>Pronto pras IAs</span><span>Domínio próprio</span>
+</div></div>
+
+<section class="block" id="trabalhos" aria-labelledby="t-trab">
+  <div class="wrap">
+    <div class="head" data-in>
+      <div><div class="eyebrow">Portfólio</div><h2 id="t-trab" style="margin-top:14px">Trabalhos</h2></div>
+      <p>Projeto no ar, produto próprio e estudo de caso. Cada um resolve um problema real de venda.</p>
+    </div>
+
+    <div class="cases">
+      <article class="case" data-in>
+        <div class="shot">
+          <img class="d" src="/multi-d.webp" width="1200" height="750" alt="Página inicial do site da Multi Acessórios Top no computador" loading="lazy" decoding="async">
+          <img class="m" src="/multi-m.webp" width="600" height="1299" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="info">
+          <div class="tags"><span class="tag live">No ar</span><span class="tag">Site exclusivo</span><span class="tag">Assistência técnica</span></div>
+          <h3>Multi Acessórios Top</h3>
+          <ul class="points">
+            <li>100 nas quatro notas do PageSpeed</li>
+            <li>Orçamento por serviço com mensagem pronta no WhatsApp</li>
+            <li>Preparado para Google e navegação por IA</li>
+          </ul>
+          <div class="links"><a class="btn btn-ghost" href="https://multiacessoriostop.com.br" target="_blank" rel="noopener">Abrir site<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </div>
+      </article>
+
+      <article class="case" data-in>
+        <div class="shot"><div class="nx-art" role="img" aria-label="Marca do AgendaNX"><div><b>NX</b><small>AGENDANX</small></div></div></div>
+        <div class="info">
+          <div class="tags"><span class="tag live">No ar</span><span class="tag">Produto próprio</span><span class="tag">Sistema web</span></div>
+          <h3>AgendaNX</h3>
+          <ul class="points">
+            <li>Agenda online para salões, barbearias e estúdios</li>
+            <li>Página pública para a cliente marcar sozinha</li>
+            <li>Notificação de retorno para quem sumiu</li>
+          </ul>
+          <div class="links">
+            <a class="btn btn-ghost" href="https://agendanx.com.br" target="_blank" rel="noopener">Conhecer<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="btn btn-ghost" href="https://agendanx.com.br/nexxosites" target="_blank" rel="noopener">Ver demonstração<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-in>
+        <div class="shot">
+          <img class="d" src="/north-d.webp" width="1200" height="750" alt="Estudo de redesenho do site de um clube de futebol, no computador" loading="lazy" decoding="async">
+          <img class="m" src="/north-m.webp" width="600" height="1299" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="info">
+          <div class="tags"><span class="tag warn">Conceito · não oficial</span><span class="tag">Redesenho</span><span class="tag">Clube de futebol</span></div>
+          <h3>North EC · estudo</h3>
+          <ul class="points">
+            <li>Uma conta só, por CPF, para sócio, ingresso e loja</li>
+            <li>Venda do sócio com preço, cotas e prazo na vitrine</li>
+            <li>Cookies com recusa de verdade (LGPD)</li>
+          </ul>
+          <div class="links"><a class="btn btn-ghost" data-north href="#" target="_blank" rel="noopener">Ver protótipo<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="encontrado" aria-labelledby="t-found" style="padding-top:0">
+  <div class="wrap">
+    <div class="found">
+      <div data-in>
+        <div class="eyebrow">Ser encontrado</div>
+        <h2 id="t-found" style="margin-top:14px">Quem procura,<br><em>acha você.</em></h2>
+        <p class="lead">Hoje o cliente pesquisa no Google ou pergunta para uma IA. Seu site é feito para aparecer nos dois e levar a pessoa direto para o seu WhatsApp.</p>
+      </div>
+      <div class="demo" data-in aria-label="Exemplo ilustrativo de busca">
+        <div class="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>conserto de celular perto de mim</span><span class="caret" aria-hidden="true"></span></div>
+        <div class="res">
+          <div class="url"><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fox"/></svg></i>suaempresa.com.br</div>
+          <b>Sua Empresa · Conserto de celular na sua cidade</b>
+          <p>Orçamento pelo WhatsApp, garantia e atendimento rápido.</p>
+        </div>
+        <div class="ai"><span class="dot" aria-hidden="true"></span><p>Uma boa opção é a <span>Sua Empresa</span>: tem site com serviços, horário e WhatsApp para orçamento.</p></div>
+        <small>Exemplo ilustrativo.</small>
+      </div>
+    </div>
+    <div class="feats" data-in><div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><h3>No Google</h3><p>Título, descrição e dados certos para aparecer quando procuram o que você vende.</p></div><div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><h3>Pronto para as IAs</h3><p>Conteúdo organizado para ChatGPT, Gemini e outras IAs lerem e citarem sua empresa.</p></div><div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3>Domínio próprio</h3><p>suaempresa.com.br registrado no seu nome. O endereço é seu, não da agência.</p></div><div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3>Google Maps</h3><p>Perfil da Empresa ligado ao site, com endereço, horário e rota.</p></div><div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3>Rápido no celular</h3><p>Abre em segundos no 4G. Ninguém espera site lento.</p></div><div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h3>Seguro</h3><p>Cadeado (HTTPS), proteção contra ataques e backup do código.</p></div></div>
+  </div>
+</section>
+
+<section class="block" id="servicos" aria-labelledby="t-svc" style="padding-top:0">
+  <div class="wrap">
+    <div class="head" data-in>
+      <div><div class="eyebrow">O que eu faço</div><h2 id="t-svc" style="margin-top:14px">Serviços</h2></div>
+      <p>Escopo fechado, sem surpresa. Você sabe o que recebe antes de começar.</p>
+    </div>
+    <div class="services" data-in>
+      <div class="svc"><span class="n">01</span><h3>Institucional</h3><p>Apresenta a empresa, mostra os serviços e leva o cliente ao WhatsApp.</p></div>
+      <div class="svc"><span class="n">02</span><h3>Catálogo</h3><p>Produtos organizados, com painel para você atualizar sozinho.</p></div>
+      <div class="svc"><span class="n">03</span><h3>Landing page</h3><p>Uma página, uma oferta, um objetivo: gerar contato.</p></div>
+      <div class="svc"><span class="n">04</span><h3>Google Maps</h3><p>Sua empresa no Perfil da Empresa do Google, do jeito certo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="processo" aria-labelledby="t-proc" style="padding-top:0">
+  <div class="wrap">
+    <div class="head" data-in>
+      <div><div class="eyebrow">Processo</div><h2 id="t-proc" style="margin-top:14px">Como funciona</h2></div>
+      <p>Tudo pelo WhatsApp, do primeiro oi ao site no ar.</p>
+    </div>
+    <ol class="steps">
+      <li class="step" data-in><div><h3>Conversa</h3><p>Entendo o negócio, o público e o que o site precisa fazer.</p></div></li>
+      <li class="step" data-in><div><h3>Prévia</h3><p>Você vê o site antes de ir ao ar e pede os ajustes.</p></div></li>
+      <li class="step" data-in><div><h3>No ar</h3><p>Domínio no seu nome, Google configurado e link pronto pra divulgar.</p></div></li>
+      <li class="step" data-in><div><h3>Suporte</h3><p>Manutenção mensal: atualizações, ajustes e segurança.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="t-final">
+  <svg class="bigfox" viewBox="0 0 100 100" aria-hidden="true"><use href="#fox"/></svg>
+  <div class="wrap" style="position:relative">
+    <h2 id="t-final" data-in>Sua empresa<br>merece aparecer.</h2>
+    <p data-in>Me conte o que você vende. O orçamento sai rápido e o preço cabe no bolso.</p>
+    <a class="btn btn-main" data-wa href="#" data-in><svg aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer data-nosnippet>
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Voltar ao topo"><svg aria-hidden="true"><use href="#fox"/></svg>NEXXO SITES</a>
+    <div class="cols">
+      <a data-wa href="#">(38) 99899-7129</a>
+      <a href="mailto:contato@nexxosites.com.br">contato@nexxosites.com.br</a>
+      <a href="https://instagram.com/nexxosites" target="_blank" rel="noopener">@nexxosites</a>
+      <span>© <span id="ano">2026</span> Nexxo Sites</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab hide" data-wa href="#" aria-label="Pedir orçamento no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var WA='https://wa.me/5538998997129?text='+encodeURIComponent('Olá! Vim pelo site da Nexxo e quero um orçamento.');
+  var NORTH='https://north-nexxo.vercel.app';
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.href=WA;a.target='_blank';a.rel='noopener'});
+  document.querySelectorAll('[data-north]').forEach(function(a){a.href=NORTH});
+  document.getElementById('ano').textContent=new Date().getFullYear();
+
+  // raposa do topo: copia as facetas para poder animar cada uma
+  var hero=document.getElementById('heroFox');
+  document.querySelectorAll('#fox polygon').forEach(function(p){hero.appendChild(p.cloneNode())});
+
+  var head=document.getElementById('top'), fab=document.querySelector('.fab');
+  function onScroll(){var y=scrollY;head.classList.toggle('solid',y>20);fab.classList.toggle('hide',y<innerHeight*.6||innerWidth>=860)}
+  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+})();
+</script>
+<script src="/motion.js" defer></script>
+<script type="module">
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduce) {
+  document.documentElement.classList.add('js');
+  try {
+    const { animate, inView, stagger } = window.Motion;
+    const ease = [0.2, 0.7, 0.1, 1];
+    animate('.hero h1 .line > span', { y: ['105%', '0%'] }, { duration: 0.9, delay: stagger(0.09), ease });
+    const facets = document.querySelectorAll('#heroFox polygon');
+    facets.forEach((f, i) => {
+      const a = (i * 47) % 360 * Math.PI / 180;
+      f.style.transformBox = 'fill-box'; f.style.transformOrigin = 'center';
+      animate(f, { opacity: [0, 1], x: [Math.cos(a) * 40, 0], y: [Math.sin(a) * 40, 0], rotate: [((i % 2) ? 1 : -1) * 35, 0], scale: [0.6, 1] },
+        { duration: 1.1, delay: 0.25 + i * 0.05, ease });
+    });
+    inView('[data-in]', (info) => { const el = info.target || info; animate(el, { opacity: 1, y: [28, 0] }, { duration: 0.8, ease }); }, { margin: '0px 0px -10% 0px' });
+  } catch (e) {
+    document.documentElement.classList.remove('js');
+  }
+}
+</script>
+</body>
+</html>
