@@ -43,6 +43,11 @@ h2{font-size:clamp(26px,5vw,38px);margin-bottom:18px}
 .i b{font-weight:600;line-height:1.3}
 .a{display:flex;flex-wrap:wrap;gap:8px}
 .a>*{flex:1}
+.gt{display:grid;gap:12px}
+@media(min-width:760px){.gt{grid-template-columns:1fr 1fr;gap:16px}}
+.t{border:1px solid var(--line);border-radius:18px;background:var(--navy);padding:16px;display:grid;gap:12px;align-content:space-between;justify-items:start}
+.t small{font-size:14px;color:var(--muted)}
+.t p{white-space:pre-line;overflow-wrap:anywhere;font-weight:500}
 #aviso{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--cream);color:var(--ink);font-weight:600;padding:14px 20px;border-radius:999px;width:max-content;max-width:calc(100vw - 32px);opacity:0;pointer-events:none;transition:opacity .2s}
 #aviso.on{opacity:1}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -79,12 +84,16 @@ h2{font-size:clamp(26px,5vw,38px);margin-bottom:18px}
     try{await navigator.clipboard.write([new ClipboardItem({'image/png':fetch(B+arq).then(function(r){return r.blob()})})]);avisa('Copiado. Agora é só colar')}
     catch(e){avisa('Não deu para copiar. Use Salvar')}
   }
+  async function copiaTexto(s){try{await navigator.clipboard.writeText(s);avisa('Copiado')}catch(e){avisa('Segure no texto para copiar')}}
+  function cartaoTexto(x){var b=el('button',{className:'p',textContent:'Copiar',onclick:function(){copiaTexto(x.texto)}});b.setAttribute('aria-label','Copiar '+x.nome);
+    return el('article',{className:'t'},[el('div',{},[el('small',{textContent:x.nome}),el('p',{textContent:x.texto})]),b])}
   async function abre(){
     $('porta').hidden=true;$('tudo').hidden=false;
     try{
       var r=await fetch(B+'lista.json',{cache:'no-cache'});if(!r.ok)throw 0;
       (await r.json()).forEach(function(g){
-        $('tudo').append(el('section',{},[el('h2',{textContent:g.grupo}),el('div',{className:'g'},g.itens.map(function(x){
+        $('tudo').append(el('section',{},[el('h2',{textContent:g.grupo}),el('div',{className:g.itens[0].texto?'gt':'g'},g.itens.map(function(x){
+          if(x.texto)return cartaoTexto(x);
           var bt=[el('button',{className:'p',textContent:'Salvar',onclick:function(){salvar(x.arq)}}),el('button',{textContent:'Copiar',onclick:function(){copiar(x.arq)}})];
           bt[0].setAttribute('aria-label','Salvar '+x.nome);bt[1].setAttribute('aria-label','Copiar '+x.nome);
           (x.extra||[]).forEach(function(n){bt.push(el('a',{className:'b',href:B+n,download:n,textContent:n.split('.').pop().toUpperCase()}))});
