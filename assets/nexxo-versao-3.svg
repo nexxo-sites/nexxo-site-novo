@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080"><defs><radialGradient id="z" gradientUnits="userSpaceOnUse" cx="540" cy="453.6" r="827"><stop offset="0" stop-color="#2E6690"/><stop offset=".42" stop-color="#1B3F63"/><stop offset=".78" stop-color="#0F2540"/></radialGradient></defs><rect width="1080" height="1080" fill="url(#z)"/><g stroke-width=".35" stroke-linejoin="round" transform="translate(135 158) scale(8.1)"><polygon points="92,6 64,32 84,50" fill="#C9793A" stroke="#C9793A"/>
+<polygon points="86,14 70,31 81,41" fill="#16304F"/>
+<polygon points="84,50 64,32 50,60" fill="#EBA15A" stroke="#EBA15A"/>
+<polygon points="84,50 50,60 50,94" fill="#E4D3BE" stroke="#E4D3BE"/>
+<polygon points="50,32 64,32 50,60" fill="#C27634" stroke="#C27634"/>
+<polygon points="71,47 59,52 68,55" fill="#0B1A2C"/>
+<polygon points="50,85 57,85 50,94" fill="#07111F" stroke="#07111F"/>
+<polygon points="8,6 36,32 16,50" fill="none" stroke="#8FC1EA" stroke-width="1"/>
+<polygon points="14,14 30,31 19,41" fill="none" stroke="#8FC1EA" stroke-width="1"/>
+<polygon points="16,50 36,32 50,60" fill="none" stroke="#8FC1EA" stroke-width="1"/>
+<polygon points="16,50 50,60 50,94" fill="none" stroke="#8FC1EA" stroke-width="1"/>
+<polygon points="36,32 50,32 50,60" fill="none" stroke="#8FC1EA" stroke-width="1"/><polygon points="29,47 41,52 32,55" fill="none" stroke="#8FC1EA" stroke-width="1"/><polyline points="43,85 50,85" fill="none" stroke="#8FC1EA" stroke-width="1"/>
+<rect x="14.5" y="48.5" width="3" height="3" fill="#F3E6D6"/>
+<rect x="6.5" y="4.5" width="3" height="3" fill="#F3E6D6"/>
+<rect x="34.5" y="30.5" width="3" height="3" fill="#F3E6D6"/>
+<rect x="48.5" y="58.5" width="3" height="3" fill="#F3E6D6"/>
+<rect x="48.5" y="92.5" width="3" height="3" fill="#F3E6D6"/>
+<rect x="48.5" y="30.5" width="3" height="3" fill="#F3E6D6"/></g></svg>

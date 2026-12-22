@@ -1,0 +1,30 @@
+[
+ {"grupo":"Adesivos sem fundo","itens":[
+  {"nome":"Raposa","arq":"nexxo-raposa.png"},
+  {"nome":"Raposa espiando","arq":"nexxo-raposa-espiando.png"},
+  {"nome":"Selo Nexxo","arq":"nexxo-selo-nexxo.png"},
+  {"nome":"Cadê seu site?","arq":"nexxo-cade-seu-site.png"},
+  {"nome":"Sites que marcam presença","arq":"nexxo-sites-que-marcam-presenca.png"},
+  {"nome":"Peça seu orçamento","arq":"nexxo-peca-seu-orcamento.png"},
+  {"nome":"Toca no link","arq":"nexxo-toca-no-link.png"},
+  {"nome":"Site novo no ar","arq":"nexxo-site-novo-no-ar.png"},
+  {"nome":"Post novo","arq":"nexxo-post-novo.png"},
+  {"nome":"Antes","arq":"nexxo-antes.png"},
+  {"nome":"Depois","arq":"nexxo-depois.png"},
+  {"nome":"@nexxosites","arq":"nexxo-arroba.png"}]},
+ {"grupo":"Foto de perfil","itens":[
+  {"nome":"A · oficial","arq":"nexxo-perfil-a.png"},
+  {"nome":"B · close","arq":"nexxo-perfil-b.png"},
+  {"nome":"C · laranja","arq":"nexxo-perfil-c.png"}]},
+ {"grupo":"Raposa em vetor","itens":[
+  {"nome":"Sem fundo","arq":"nexxo-raposa-sem-fundo.png","extra":["nexxo-raposa-sem-fundo.svg","nexxo-raposa-sem-fundo.pdf"]},
+  {"nome":"Fundo azul","arq":"nexxo-perfil-a.png","extra":["nexxo-raposa-fundo-azul.svg","nexxo-raposa-fundo-azul.pdf"]}]},
+ {"grupo":"Versões da raposa","itens":[
+  {"nome":"Janela do site","arq":"nexxo-versao-1.png","extra":["nexxo-versao-1.svg"]},
+  {"nome":"Raposa no código","arq":"nexxo-versao-2.png","extra":["nexxo-versao-2.svg"]},
+  {"nome":"Do projeto ao pronto","arq":"nexxo-versao-3.png","extra":["nexxo-versao-3.svg"]}]},
+ {"grupo":"Capas de posts","itens":[
+  {"nome":"5 erros","arq":"nexxo-capa-5-erros.png"},
+  {"nome":"Parece caro?","arq":"nexxo-capa-parece-caro.png"},
+  {"nome":"A IA indicou","arq":"nexxo-capa-ia-indicou.png"}]}
+]

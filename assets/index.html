@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1A2C">
+<title>Criativos · Nexxo Sites</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#D9914A;--orange-hi:#EBA15A;--cream:#F3E6D6;--navy:#16304F;--deep:#0B1A2C;--ink:#07111F;--muted:#A9B4C2;--line:rgba(243,230,214,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--deep);color:var(--cream);font:400 16px/1.5 Inter,system-ui,sans-serif;min-height:100svh}
+h1,h2{font-family:Archivo,Inter,sans-serif;font-stretch:88%;font-weight:850;letter-spacing:-.025em;line-height:.95;text-transform:uppercase}
+img{display:block;max-width:100%}
+button,a.b{font:600 14px/1 Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--cream);display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;touch-action:manipulation;transition:background .2s}
+.p{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+.p:hover{background:var(--orange-hi)}
+button:not(.p):hover,a.b:hover{background:rgba(243,230,214,.1)}
+:focus-visible{outline:2px solid var(--orange-hi);outline-offset:3px}
+#porta{min-height:100svh;display:grid;place-items:center;padding:24px;background:radial-gradient(80% 60% at 50% 30%,#2E6690 0,transparent 65%),linear-gradient(#16304F,#0B1A2C 78%)}
+#porta form{width:min(100%,300px);display:grid;gap:14px;justify-items:center;text-align:center}
+#porta img{width:120px;height:120px}
+#porta h1{font-size:40px}
+#porta label{font-weight:500}
+#porta input{width:100%;height:60px;border-radius:16px;border:1px solid rgba(243,230,214,.45);background:rgba(7,17,31,.55);color:var(--cream);font:600 28px/1 Inter;letter-spacing:.4em;text-align:center;padding-left:.4em}
+#porta button{width:100%;min-height:52px;font-size:16px}
+#erro{min-height:24px;color:#FFC48A}
+main{max-width:1200px;margin:0 auto;padding:32px clamp(16px,4vw,48px) calc(64px + env(safe-area-inset-bottom))}
+main>h1{font-size:clamp(44px,9vw,84px)}
+section{margin-top:48px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:18px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:14px}
+@media(min-width:760px){.g{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}}
+.c{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:var(--navy)}
+.v{position:relative;aspect-ratio:1;background:#2E6690}
+.v img{position:absolute;inset:18px;width:calc(100% - 36px);height:calc(100% - 36px);object-fit:contain}
+.i{padding:12px;display:grid;gap:10px;flex:1;align-content:space-between}
+.i b{font-weight:600;line-height:1.3}
+.a{display:flex;flex-wrap:wrap;gap:8px}
+.a>*{flex:1}
+#aviso{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--cream);color:var(--ink);font-weight:600;padding:14px 20px;border-radius:999px;width:max-content;max-width:calc(100vw - 32px);opacity:0;pointer-events:none;transition:opacity .2s}
+#aviso.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="porta" hidden><form>
+  <img src="/favicon.svg" alt="" width="120" height="120">
+  <h1>Criativos</h1>
+  <label for="s">Senha</label>
+  <input id="s" type="password" inputmode="numeric" maxlength="4" autocomplete="off" aria-describedby="erro">
+  <button class="p">Entrar</button>
+  <div id="erro" role="alert"></div>
+</form></div>
+<main id="tudo" hidden><h1>Criativos</h1></main>
+<div id="aviso" role="status"></div>
+<script>
+(function(){
+  // Trava simples para afastar curioso. Não é segurança: não coloque nada sigiloso aqui.
+  var H='07881f6abc464ab5ab337908f54bcac6f25f9970998a453654b6796dd8163b7d',K='nexxo-criativos',B='/assets/';
+  var $=function(i){return document.getElementById(i)},t;
+  function avisa(m){$('aviso').textContent=m;$('aviso').className='on';clearTimeout(t);t=setTimeout(function(){$('aviso').className=''},2600)}
+  function el(n,p,f){var e=Object.assign(document.createElement(n),p||{});(f||[]).forEach(function(x){e.append(x)});return e}
+  async function hash(s){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('nexxo:'+s));return Array.from(new Uint8Array(b),function(x){return x.toString(16).padStart(2,'0')}).join('')}
+  var toque=matchMedia('(pointer:coarse)').matches;
+  async function salvar(arq){
+    if(toque&&navigator.canShare){try{
+      var b=await(await fetch(B+arq)).blob(),f=new File([b],arq,{type:b.type});
+      if(navigator.canShare({files:[f]})){await navigator.share({files:[f]});return}
+    }catch(e){if(e.name==='AbortError')return}}
+    var a=el('a',{href:B+arq,download:arq});document.body.append(a);a.click();a.remove();avisa('Baixando')
+  }
+  async function copiar(arq){
+    try{await navigator.clipboard.write([new ClipboardItem({'image/png':fetch(B+arq).then(function(r){return r.blob()})})]);avisa('Copiado. Agora é só colar')}
+    catch(e){avisa('Não deu para copiar. Use Salvar')}
+  }
+  async function abre(){
+    $('porta').hidden=true;$('tudo').hidden=false;
+    try{
+      var r=await fetch(B+'lista.json',{cache:'no-cache'});if(!r.ok)throw 0;
+      (await r.json()).forEach(function(g){
+        $('tudo').append(el('section',{},[el('h2',{textContent:g.grupo}),el('div',{className:'g'},g.itens.map(function(x){
+          var bt=[el('button',{className:'p',textContent:'Salvar',onclick:function(){salvar(x.arq)}}),el('button',{textContent:'Copiar',onclick:function(){copiar(x.arq)}})];
+          bt[0].setAttribute('aria-label','Salvar '+x.nome);bt[1].setAttribute('aria-label','Copiar '+x.nome);
+          (x.extra||[]).forEach(function(n){bt.push(el('a',{className:'b',href:B+n,download:n,textContent:n.split('.').pop().toUpperCase()}))});
+          return el('article',{className:'c'},[el('div',{className:'v'},[el('img',{src:B+x.arq,alt:x.nome,loading:'lazy',decoding:'async'})]),el('div',{className:'i'},[el('b',{textContent:x.nome}),el('div',{className:'a'},bt)])])
+        }))]))
+      })
+    }catch(e){$('tudo').append(el('p',{textContent:'Não carregou. Atualize a página.'}))}
+  }
+  var ok;try{ok=localStorage.getItem(K)===H}catch(e){}
+  if(ok)return abre();
+  $('porta').hidden=false;$('s').focus();
+  async function tenta(){
+    if(await hash($('s').value)===H){try{localStorage.setItem(K,H)}catch(e){}abre()}
+    else{$('erro').textContent='Senha errada';$('s').value='';$('s').focus()}
+  }
+  document.forms[0].onsubmit=function(e){e.preventDefault();tenta()};
+  $('s').oninput=function(){$('erro').textContent='';};
+})();
+</script>
+</body>
+</html>
