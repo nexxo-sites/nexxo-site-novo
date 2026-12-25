@@ -1,5 +1,6 @@
 import sys,os; sys.path.insert(0,'/home/claude/ig')
 from semana1 import *
+import extra
 from playwright.sync_api import sync_playwright
 import json
 sc=json.loads(os.environ.get('SC','[[100,"Desempenho"],[100,"Acessibilidade"],[100,"Práticas"],[100,"SEO"]]'))
