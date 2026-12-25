@@ -14,7 +14,7 @@ def bar(l,p,c): return f'<div><div style="font:600 48px Inter;margin-bottom:18px
 V['site-lento'][1:]=[
  slide('deep',H('O que<br><b>pesa</b>',170)+A(bar('Foto direto da câmera',94,O)+bar('Vídeo que toca sozinho',80,OD)+bar('Efeito em tudo',56,'#4F87B3')+bar('Texto',5,C),88,470,904,None,'display:grid;gap:44px')+T('Texto pesa quase nada. Foto pesa muito.',48,1170)),
  slide('rich',H('Como<br><b>resolver</b>',170)+rows(['Comprimir as fotos','Vídeo só quando tocar','Efeito só onde ajuda','Menos coisa na primeira tela'],500,54,56)+T('Squoosh.app comprime foto de graça.',48,1130)),
- cta('orange','Conta os<br>segundos.','Abre o seu nos dados móveis e comenta quanto deu.',170)]
+ cta('orange','Conta os<br>segundos.','Abre o seu site e comenta quanto deu.',170)]
 info=lambda a,b:f'<div style="display:flex;justify-content:space-between;gap:20px;padding:30px 0;border-bottom:3px solid {CS}"><span style="color:#6b5b48">{a}</span><b style="font-weight:600">{b}</b></div>'
 V['o-que-digitam'][1:]=[
  slide('orange',H('Achou<br>a resposta?<br><b>Ele chama.</b>',140)+browser(f'<div style="padding:16px 48px;font:500 42px Inter">{info("Horário","seg a sáb, 8h às 18h")}{info("Endereço","Rua das Flores, 100")}{info("Preço","a partir de R$ 80")}</div>',88,560,904,440,'suaempresa.com.br')+T('Tudo numa tela, sem precisar perguntar.',48,1090)),
