@@ -11,7 +11,7 @@ for k,q,n,t in L:
     nm=lambda f:os.path.basename(f).replace('-1.jpg','-1b.jpg') if k in B1 else os.path.basename(f)
     for f in fs: shutil.copy(f,R+'posts/'+nm(f))
     its.append({"nome":n,"quando":q,"fotos":['posts/'+nm(f) for f in fs],"legenda":t}); assert len(t)<2200
-bio="Sites e sistemas que marcam presença 🦊\nInstitucional · Catálogo · Sistema\nRápido no celular, pronto pro Google e pras IAs\nOrçamento no WhatsApp 👇"
+bio="Quer que a IA indique sua empresa? 🦊\nSites e sistemas prontos pro Google e pras IAs\nInstitucional · Catálogo · Sistema\nOrçamento no WhatsApp 👇"
 print('bio',len(bio),'posts',len(its),'fotos',sum(len(i['fotos']) for i in its)); assert len(bio)<=150
 for g in D:
     for i in g['itens']:
