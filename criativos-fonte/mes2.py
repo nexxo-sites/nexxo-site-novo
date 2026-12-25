@@ -1,0 +1,89 @@
+from mes1 import *
+def P_(k,cap,*s): X[k]=list(s); CAP[k]=cap
+P_('bate-o-olho','Você lê site inteiro? Seu cliente também não.\n\nEle bate o olho, acha o que quer ou vai embora.\n\nTrês coisas têm que aparecer logo de cara: o que você faz, por que confiar e como te chamar.\n\nO seu passa no teste? Conta aqui.',
+ tw('blue','Seu cliente não lê o seu site.<br><br><b style="color:#FFD9A8">Ele bate o olho.</b>',fox(620,'position:absolute;left:230px;top:800px')),
+ li('orange','Ele procura<br><b>três coisas</b>',['O que você faz','Por que confiar em você','Como te chamar'],'Se não acha rápido, fecha.',s=62,gap=70),
+ vs('deep','Testa<br><b>no seu</b>','Confuso',mini('Soluções integradas para o seu dia a dia','Saiba mais','#cfc3b2'),'Claro',mini('Conserto geladeira hoje','Chamar agora',O),'Qual dos dois você chamaria?',z=140))
+P_('cores-dos-bichos','Travou na hora de escolher as cores do seu negócio? Olha pra natureza. 🦊🦜\n\nEla já testou as combinações há muito tempo.\n\nDica: escolha uma cor principal, uma de apoio e uma só pra destacar o botão.\n\nQual bicho combina com a sua marca? Comenta aqui e manda pra quem está criando um negócio.',
+ slide('rich',H('A natureza<br>já escolheu<br><b>as cores do<br>seu site</b>',158)+fox(640,'position:absolute;left:220px;top:730px')),
+ bicho('raposa','#1B3F63','Confiança com energia. É a nossa.'),bicho('arara','#0F5A3C','Alegre. Boa pra festa e comida.'),bicho('tucano','#1F6B4A','Forte e elegante. Boa pra loja e moda.'),bicho('sapo','#143D22','Viva. Boa pra comida saudável.'),bicho('tartaruga','#0F4F5C','Calma. Boa pra saúde e bem-estar.'),
+ cta('orange','Qual<br>é a sua?','Comenta o bicho que combina com você.',190))
+P_('dominio-casa','Domínio, hospedagem, site... parece grego, mas é igual montar uma casa. 🏠\n\nDomínio é o endereço.\nHospedagem é o terreno.\nSite é a casa.\n\nPrecisa dos três pra alguém conseguir te visitar.\n\nSalva pra não esquecer. Qual deles você não sabia o que era?',
+ big('orange','Todo mundo<br>fala.<br><b>Ninguém<br>explica.</b>','Domínio, hospedagem e site.'),
+ item('blue','Domínio','É o endereço. O nome que a pessoa digita.',big2('suaempresa<br>.com.br',z=112)),
+ item('deep','Hospedagem','É o terreno. O lugar onde o site fica guardado.','<svg viewBox="0 0 200 120" style="width:640px"><rect x="20" y="14" width="160" height="26" rx="6" fill="#1B3F63"/><rect x="20" y="47" width="160" height="26" rx="6" fill="#2E6690"/><rect x="20" y="80" width="160" height="26" rx="6" fill="#1B3F63"/><g fill="#EBA15A"><circle cx="36" cy="27" r="5"/><circle cx="36" cy="60" r="5"/><circle cx="36" cy="93" r="5"/></g></svg>'),
+ item('orange','Site','É a casa. O que a pessoa vê quando chega.','<svg viewBox="0 0 200 130" style="width:600px"><path d="M100 10L20 66h20v54h120V66h20z" fill="#D9914A"/><rect x="84" y="78" width="32" height="42" fill="#0B1A2C"/><rect x="54" y="74" width="20" height="20" fill="#F3E6D6"/><rect x="126" y="74" width="20" height="20" fill="#F3E6D6"/></svg>'),
+ cta('deep','Agora você<br>também<br><b>explica.</b>','Manda pra quem vive confundindo.',150))
+cafe1=mini('Café fresco toda manhã','Ver cardápio',O)
+P_('mesmo-servico','O café é o mesmo. A primeira impressão, não.\n\nA pessoa ainda não provou o seu produto. Ela só tem o que está vendo pra decidir.\n\nVisual não deixa o produto melhor. Mas faz a pessoa acreditar que ele é bom.\n\nEm qual você entraria? 1 ou 2?',
+ vs('blue','O mesmo café.<br><b>Qual você paga<br>mais caro?</b>','1',bad('Café da Praça'),'2',mini('Café da Praça','Ver cardápio',O,INK,C,D,'Playfair Display'),z=104,y=440,h=700),
+ li('blue','O que mudou<br><b>de um pro outro</b>',['Menos cor','Menos palavra','Uma letra bonita','Um botão só'],'O café continua igual.',z=116,s=60,gap=60),
+ big('orange','Quem não<br>te conhece<br><b>julga pelo<br>que vê</b>','Em qual você entraria?'))
+P_('ias-uteis','“Qual IA eu uso pra isso?” 🤖\n\nSalva esse post e não pergunta mais:\n\nEscrever: ChatGPT, Claude ou Gemini\nPesquisar com fonte: Perplexity\nEstudar seus arquivos: NotebookLM\nFazer arte: Canva\nCriar voz: ElevenLabs\n\nQuase todas têm versão grátis com limite. Só não coloque senha nem dado de cliente nelas, e sempre confira a resposta.\n\nManda pra quem ainda faz tudo na mão.',
+ big('rich','IAs que<br>trabalham<br><b>de graça<br>pra você</b>','Uma pra cada tarefa.'),
+ item('orange','Escrever','Legenda, mensagem pra cliente, descrição de produto.',big2('ChatGPT<br>Claude<br>Gemini',z=104)),
+ item('blue','Pesquisar','Responde e mostra de onde tirou.',big2('Perplexity',z=120)),
+ item('deep','Estudar','Você manda o PDF e pergunta o que quiser.',big2('NotebookLM',z=110)),
+ item('orange','Criar arte','Post, cardápio, cartão de visita.',big2('Canva',z=170)),
+ item('blue','Criar voz','Transforma texto em fala.',big2('ElevenLabs',z=124)),
+ li('rich','Antes<br><b>de usar</b>',['Não coloque senha','Não coloque dado de cliente','Confira se é verdade'],'A versão grátis tem limite de uso.',z=150,s=58,gap=66),
+ cta('orange','Salva<br>agora.','Amanhã você vai precisar.',200))
+X['site-confeitaria']=se('confeitaria','blue','Bolo que<br>acaba<br>antes do<br>parabéns.','Encomendar','#6B2E3F','Antes de<br><b>encomendar</b>',['Foto grande de cada bolo','Quantas pessoas serve','Quantos dias antes pedir','Sabores numa lista só'],'Tudo claro',[('Bolo pequeno','R$ 90'),('Bolo médio','R$ 150'),('Cento de doce','R$ 120')])
+CAP['site-confeitaria']='Se eu fizesse o site da confeitaria, ninguém ia precisar perguntar “quanto é o bolo?”. 🎂\n\nFoto grande, quantas pessoas serve, com quantos dias pedir e o preço.\n\n(Confeitaria e preços inventados pra este exemplo.)\n\nMarca uma confeiteira que ia gostar de ver isso.'
+P_('link-golpe','Antes de clicar, olha essas 4 coisas. ⚠️\n\n1. O endereço está escrito certo?\n2. Tem pressa? “Só hoje”, “sua conta será bloqueada”\n3. Pede senha ou código?\n4. Você estava esperando essa mensagem?\n\nNa dúvida, não clica. Abre o aplicativo ou digita o site você mesmo.\n\nManda no grupo da família. Sério.',
+ slide('deep',H('Você<br>clicaria<br><b>nesse link?</b>',160)+A('<b>Banco</b><br>Sua conta será bloqueada HOJE. Confirme seus dados:<br><span style="color:#1a5fd0;text-decoration:underline">seu-bannco-seguro.example</span>',88,650,860,None,f'background:{W1};color:{INK};border-radius:40px 40px 40px 8px;padding:48px;font:500 50px/1.4 Inter')),
+ li('orange','É golpe.<br><b>Olha por quê</b>',['Nome escrito errado: “bannco”','Pressa: “HOJE”','Pede seus dados','Chegou do nada'],'',z=140,s=56,gap=62),
+ li('blue','O que<br><b>fazer</b>',['Não clica','Abre o app do banco','Liga no número do cartão','Apaga a mensagem'],'',z=160,s=60,gap=62),
+ cta('deep','Manda no<br><b>grupo da<br>família.</b>','Alguém lá vai precisar.',165))
+P_('ia-faz-site','A IA faz um site em 5 minutos. É verdade.\n\nA gente também usa IA. Ela adianta muito o trabalho.\n\nMas ela não sabe o que o seu cliente sempre pergunta, o que te diferencia e o que fazer quando o site cai.\n\nFerramenta todo mundo tem. O que muda é quem usa.\n\nConcorda ou discorda? Quero ler.',
+ tw('orange','A IA faz um site em <b>5 minutos.</b><br><br>Então por que alguém ainda paga por um?',fox(600,'position:absolute;left:240px;top:830px',DARK)),
+ vs('deep','O que ela<br><b>entrega sozinha</b>','Só IA',mini('Bem-vindo à nossa empresa','Saiba mais','#7B5CFF','#fff','#fff','#2a1f55'),'IA + pessoa',mini('Troca de óleo em 30 min','Marcar agora',O),'Um serve pra qualquer um. O outro é seu.',z=112),
+ li('blue','O que ela<br><b>não sabe</b>',['O que seu cliente pergunta','O que só você faz','O que não pode prometer','Resolver quando sai do ar'],'',z=150,s=56,gap=62),
+ big('orange','IA é a<br>ferramenta.<br><b>Não é o<br>pedreiro.</b>','Concorda?',150))
+P_('botao','Um botão muda tudo.\n\n“Clique aqui” não diz nada. “Ver preços” diz.\n\nRegra fácil: a pessoa tem que saber o que vai acontecer antes de tocar.\n\nAbre o seu site: o que está escrito no botão principal?',
+ slide('blue',H('Qual botão<br><b>você<br>apertaria?</b>',150)+A(btn('Clique aqui','#8a99a8','#20303f',54),88,640)+A(btn('Quero meu orçamento',O,INK,60),88,860)),
+ vs('orange','Diz o que<br><b>vai acontecer</b>','Vago',f'<div style="display:grid;gap:36px;place-items:center;height:100%;align-content:center">{btn("Enviar","#cfc3b2",INK,36)}{btn("Saiba mais","#cfc3b2",INK,36)}{btn("Clique aqui","#cfc3b2",INK,36)}</div>','Claro',f'<div style="display:grid;gap:36px;place-items:center;height:100%;align-content:center">{btn("Pedir orçamento",D,C,34)}{btn("Ver preços",D,C,36)}{btn("Marcar horário",D,C,34)}</div>','',z=124),
+ li('deep','Botão<br><b>bom tem</b>',['Palavra que explica','Cor que aparece','Tamanho do dedo','Só um principal na tela'],'',z=160,s=58,gap=62),
+ cta('orange','Abre o<br>seu site.','O que está escrito no botão?',180))
+P_('senha','Se a sua senha é nome + ano de nascimento, para tudo e lê isso. 🔐\n\n1. Junta 4 palavras que não têm nada a ver\n2. Uma senha diferente pra cada conta importante\n3. Liga a verificação em duas etapas no WhatsApp, no e-mail e no Instagram\n\nNunca mande o código que chega por SMS. Pra ninguém.\n\nManda pra quem usa a mesma senha em tudo.',
+ slide('rich',H('Sua senha<br><b>é assim?</b>',170)+A('maria1990',88,560,904,None,f'background:{W1};color:{INK};border-radius:32px;padding:56px;font:700 96px Space Mono')+T('Nome + ano é fácil de adivinhar.',50,880)+fox(480,'position:absolute;left:300px;top:960px')),
+ slide('orange',H('Troca por<br><b>uma frase</b>',160)+A('girafa-toca-<br>violao-segunda',88,520,904,None,f'background:{D};color:{C};border-radius:32px;padding:56px;font:700 74px/1.3 Space Mono')+T('Grande, estranha e fácil de lembrar. Só não use essa aqui.',52,960)),
+ li('blue','E faz<br><b>mais isso</b>',['Uma senha pra cada conta','Verificação em duas etapas','Nunca passar código por mensagem'],'',z=160,s=56,gap=70),
+ cta('deep','Troca<br><b>hoje.</b>','Começa pelo e-mail. Ele abre todas as outras.',200))
+def t2(bg,n,u,d,v): return item(bg,n,d,v,u)
+P_('sites-gratis-2','Parte 2 dos sites que a gente usa e quase não conta. 🔗\n\nphotopea.com: edita foto direto no navegador\ncoolors.co: monta combinação de cores\nunsplash.com: foto bonita de graça\nfonts.google.com: letras de graça\ntinypng.com: deixa a imagem mais leve\n\nSalva e manda pra quem vive pedindo.\n\nQuer a parte 3?',
+ big('orange','Sites que<br>eu quase<br><b>não queria<br>te contar</b>','Todos têm versão grátis.'),
+ t2('blue','Photopea','photopea.com','Edita foto sem instalar nada.',f'<div style="display:flex;gap:24px;align-items:center">{fox(260)}<div style="border:6px dashed #2E6690;padding:20px">{fox(260,"",DARK)}</div></div>'),
+ t2('deep','Coolors','coolors.co','Monta cores que combinam.',f'<div style="display:grid;grid-template-columns:repeat(5,1fr);width:904px;height:480px">'+''.join(f'<i style="background:{c}"></i>' for c in [D,B,CS,O,RUST])+'</div>'),
+ t2('orange','Unsplash','unsplash.com','Foto bonita e grátis pra usar.','<svg viewBox="0 0 904 480" style="width:904px;height:480px"><rect width="904" height="480" fill="#8FC1EA"/><circle cx="690" cy="130" r="60" fill="#FFF3D6"/><path d="M0 480L280 170 470 370 620 240 904 480z" fill="#1B3F63"/><path d="M280 170L340 235 290 260 230 226z" fill="#fff"/></svg>'),
+ t2('blue','Google<br>Fonts','fonts.google.com','Milhares de letras de graça.',f'<div style="font-size:120px;line-height:1.15;text-align:center"><span style="font-family:Pacifico">Aa</span> &nbsp;<span style="font-family:Playfair Display;font-weight:700">Aa</span><br><span style="font-family:Space Mono;font-weight:700">Aa</span> &nbsp;<span style="font-family:Archivo;font-weight:850">Aa</span></div>'),
+ t2('deep','TinyPNG','tinypng.com','Deixa a imagem leve pro site.',big2('pesada<br><span style="color:#1f7a45;font-size:80px">leve</span>',z=150)),
+ cta('orange','Quer a<br>parte 3?','Comenta que a gente faz.',190))
+X['site-oficina']=se('oficina','deep','Seu carro<br>pronto.<br>Sem<br>surpresa.','Pedir orçamento','#5A2416','O cliente<br><b>quer saber</b>',['Quanto custa mais ou menos','Quanto tempo demora','Se tem garantia','Se avisa quando fica pronto'],'Preço na tela',[('Troca de óleo','R$ 120'),('Alinhamento','R$ 80'),('Revisão','a partir de R$ 250')])
+CAP['site-oficina']='Todo mundo tem medo de oficina pelo mesmo motivo: surpresa na conta. 🔧\n\nSe eu fizesse o site, isso ia ser a primeira coisa a resolver: preço de partida, prazo e garantia na tela.\n\n(Oficina e preços inventados pra este exemplo.)\n\nMarca aquele mecânico de confiança.'
+ic=lambda s:f'<svg viewBox="0 0 100 100" style="width:330px;height:330px">{s}</svg>'
+P_('botao-de-comida','Você usa todo dia e não sabia o nome. 🍔\n\n☰ é hambúrguer\n⋮ é kebab\n⋯ é almôndega\nE a tela em quadradinhos é bento, igual à marmita japonesa.\n\nDesigner estava com fome, só pode.\n\nManda pra alguém que não vai acreditar.',
+ slide('orange',H('Esse botão<br>tem nome<br><b>de comida</b>',160)+A(ic(f'<g fill="{D}"><rect x="12" y="18" width="76" height="13" rx="6"/><rect x="12" y="44" width="76" height="13" rx="6"/><rect x="12" y="70" width="76" height="13" rx="6"/></g>'),375,640)+T('Qual?',64,1100,st='text-align:center;width:904px;font-weight:700')),
+ item('deep','Hambúrguer','Pão, carne e pão. Abre o menu.',ic(f'<path d="M12 40c0-16 16-24 38-24s38 8 38 24z" fill="{OD}"/><rect x="10" y="46" width="80" height="13" rx="6" fill="#6b3414"/><path d="M12 66h76c0 11-8 18-18 18H30c-10 0-18-7-18-18z" fill="{OD}"/>')),
+ item('blue','Kebab','Três pontinhos em pé. Mostra mais opções.',ic(f'<rect x="47" y="4" width="6" height="92" fill="#b9a68c"/><circle cx="50" cy="24" r="13" fill="#6b3414"/><circle cx="50" cy="51" r="13" fill="{OD}"/><circle cx="50" cy="78" r="13" fill="#6b3414"/>')),
+ item('orange','Almôndega','Três pontinhos deitados. Mesma ideia.',ic('<circle cx="20" cy="50" r="14" fill="#6b3414"/><circle cx="50" cy="50" r="14" fill="#6b3414"/><circle cx="80" cy="50" r="14" fill="#6b3414"/>')),
+ item('deep','Bento','Quadros de tamanhos diferentes, igual à marmita japonesa.',ic(f'<g><rect x="6" y="10" width="52" height="38" rx="6" fill="{B}"/><rect x="63" y="10" width="31" height="80" rx="6" fill="{OD}"/><rect x="6" y="53" width="24" height="37" rx="6" fill="{D}"/><rect x="35" y="53" width="23" height="37" rx="6" fill="{CS}"/></g>')),
+ cta('orange','Deu<br>fome?','Manda pra quem não vai acreditar.',210))
+P_('perguntas-orcamento','Vai contratar um site? Faz essas perguntas antes de pagar. Pra gente também.\n\n1. O domínio fica no meu nome?\n2. O que a mensalidade inclui?\n3. Quem muda os textos depois?\n4. Se eu sair, o que fica comigo?\n5. Quando fica pronto?\n\nQuem trabalha direito responde sem enrolar.\n\nSalva pra usar na hora certa.',
+ big('rich','5 perguntas<br><b>antes de<br>pagar por<br>um site</b>','Pergunta até pra gente.',150),
+ slide('orange',H('O domínio<br>fica no<br><b>meu nome?</b>',160)+browser(big2('suaempresa.com.br',z=84).replace('text-align:center','padding:110px 40px;text-align:center'),88,620,904,340,'')+T('Tem que ficar. É o endereço do seu negócio.',50,1060)),
+ slide('blue',H('A mensalidade<br><b>inclui o quê?</b>',130)+rows(['Hospedagem?','Pequenas mudanças?','Suporte se sair do ar?'],480,60,64)+T('Peça por escrito.',50,1080)),
+ slide('deep',H('E se eu<br><b>sair?</b>',180)+T('O que fica com você e o que não fica?<br><br>Combinar antes evita briga depois.',62,560)+fox(460,'position:absolute;right:-60px;top:880px')),
+ li('orange','E mais<br><b>duas</b>',['Quem muda os textos depois?','Quando fica pronto?'],'Anota a resposta.',z=170,s=58,gap=80),
+ cta('deep','Salva<br><b>essas.</b>','Quem trabalha direito responde sem enrolar.',200))
+def loja(c,fg,bg_): return f'<div style="height:100%;background:{bg_};padding:34px 24px"><div style="font:800 44px/1 Archivo;color:{fg}">Flor do Dia</div><div style="height:240px;border-radius:20px;background:{c};margin:26px 0"></div>{btn("Comprar",c,"#fff" if c!=O else INK,30)}</div>'
+P_('mesma-loja','Mesma loja. Mesmo texto. Só mudei a cor.\n\nE a sensação mudou inteira, né?\n\nNão existe cor que vende sozinha. Existe cor que combina com o que você vende.\n\nQual das três você compraria: 1, 2 ou 3?',
+ slide('deep',H('Só mudei<br><b>a cor</b>',180)+''.join(A(f'<div style="height:560px">{loja(*z)}</div>',60+i*326,500,308,None,'border-radius:28px;overflow:hidden') for i,z in enumerate([('#C2476B','#5a1730','#fde8ee'),('#1f7a45','#123d24','#e8f3e6'),('#2a2a2e','#111','#e9e6e1')]))+A(''.join(f'<span style="width:308px;text-align:center">{i}</span>' for i in (1,2,3)),60,1100,None,None,'display:flex;gap:18px;font:850 90px Archivo')),
+ li('orange','O que cada<br>uma <b>passa</b>',['1: carinho e presente','2: natureza e cuidado','3: luxo e preço alto'],'O produto é o mesmo.',z=130,s=58,gap=74),
+ li('blue','Como<br><b>escolher</b>',['Pensa no que você vende','Olha quem compra','Escolhe uma e repete sempre'],'',z=170,s=58,gap=70),
+ cta('orange','1, 2<br>ou 3?','Comenta qual você compraria.',220))
+P_('wifi','Antes de xingar a internet, faz isso. 📶\n\n1. Tira o roteador da tomada, espera 30 segundos e liga de novo\n2. Coloca ele no alto e no meio da casa\n3. Afasta do micro-ondas\n4. Perto do roteador, usa a rede com “5G” no nome\n\nEsse 5G do Wi-Fi não é o mesmo do celular. É só uma rede mais rápida que alcança menos.\n\nManda pra quem coloca o roteador atrás da TV.',
+ slide('orange',H('Seu Wi‑Fi<br>não é ruim.<br><b>Ele tá no<br>lugar errado</b>',146)+A(ic(f'<g fill="none" stroke="{D}" stroke-width="9" stroke-linecap="round"><path d="M10 40c24-22 56-22 80 0"/><path d="M25 57c15-13 35-13 50 0"/></g><circle cx="50" cy="78" r="9" fill="{D}"/>'),370,780)),
+ li('deep','Tira ele<br><b>daí</b>',['De trás da TV','De dentro do armário','De perto do micro-ondas','Do chão'],'',z=170,s=60,gap=62),
+ li('blue','E faz<br><b>assim</b>',['No alto','No meio da casa','Desliga 30 segundos e liga','Perto dele, usa a rede 5G'],'',z=170,s=60,gap=62),
+ cta('orange','Melhorou?','Manda pra quem esconde o roteador.',170))

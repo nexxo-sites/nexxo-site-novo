@@ -56,6 +56,9 @@ h2{font-size:clamp(26px,5vw,38px);margin-bottom:18px}
 .po>.a{display:flex}
 @media(min-width:760px){.po>.a>*{flex:none}}
 .fx img{width:180px;aspect-ratio:4/5;border-radius:10px;flex:none;scroll-snap-align:start}
+.fx video{width:220px;aspect-ratio:9/16;border-radius:10px;background:#07111F;flex:none}
+#ir{display:flex;gap:8px;overflow-x:auto;margin-top:20px;padding-bottom:4px}
+#ir a{flex:none}
 .po details{margin:12px 16px 0;color:var(--muted)}
 .po summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--cream);font-weight:500}
 .po details p{white-space:pre-line;max-width:65ch}
@@ -100,22 +103,22 @@ h2{font-size:clamp(26px,5vw,38px);margin-bottom:18px}
   async function salvarTodas(x){
     if(!(toque&&navigator.canShare)){x.fotos.forEach(function(n,i){setTimeout(function(){var a=el('a',{href:B+n,download:n.split('/').pop()});document.body.append(a);a.click();a.remove()},i*350)});avisa('Baixando '+x.fotos.length);return}
     try{
-      if(!pronto[x.nome]){avisa('Preparando');pronto[x.nome]=await Promise.all(x.fotos.map(async function(n){var b=await(await fetch(B+n)).blob();return new File([b],n.split('/').pop(),{type:'image/jpeg'})}))}
+      if(!pronto[x.nome]){avisa('Preparando');pronto[x.nome]=await Promise.all(x.fotos.map(async function(n){var b=await(await fetch(B+n)).blob();return new File([b],n.split('/').pop(),{type:b.type||'image/jpeg'})}))}
       await navigator.share({files:pronto[x.nome]})
     }catch(e){if(e.name!=='AbortError')avisa(e.name==='NotAllowedError'?'Pronto. Toque de novo':'Segure em cada foto para salvar')}
   }
   function cartaoPost(x){
-    var s=el('button',{className:'p',textContent:x.fotos.length>1?'Salvar '+x.fotos.length+' fotos':'Salvar foto',onclick:function(){salvarTodas(x)}}),c=el('button',{textContent:'Copiar legenda',onclick:function(){copiaTexto(x.legenda)}});
+    var s=x.video?el('button',{className:'p',textContent:'Salvar vídeo',onclick:function(){salvarTodas({nome:x.nome,fotos:[x.video]})}}):el('button',{className:'p',textContent:x.fotos.length>1?'Salvar '+x.fotos.length+' fotos':'Salvar foto',onclick:function(){salvarTodas(x)}}),c=el('button',{textContent:'Copiar legenda',onclick:function(){copiaTexto(x.legenda)}});
     s.setAttribute('aria-label',s.textContent+': '+x.nome);c.setAttribute('aria-label','Copiar legenda: '+x.nome);
-    return el('article',{className:'po'},[el('small',{textContent:x.quando}),el('b',{textContent:x.nome}),el('div',{className:'fx',tabIndex:0},x.fotos.map(function(n,i){return el('img',{src:B+n,alt:x.nome+', foto '+(i+1),loading:'lazy',decoding:'async'})})),el('div',{className:'a'},[s,c]),el('details',{},[el('summary',{textContent:'Ver legenda'}),el('p',{textContent:x.legenda})])])}
+    return el('article',{className:'po'},[el('small',{textContent:x.quando}),el('b',{textContent:x.nome}),el('div',{className:'fx',tabIndex:0},x.video?[el('video',{src:B+x.video,poster:B+x.poster,controls:true,playsInline:true,preload:'none'})]:x.fotos.map(function(n,i){return el('img',{src:B+n,alt:x.nome+', foto '+(i+1),loading:'lazy',decoding:'async'})})),el('div',{className:'a'},[s,c]),el('details',{},[el('summary',{textContent:'Ver legenda'}),el('p',{textContent:x.legenda})])])}
   function cartaoTexto(x){var b=el('button',{className:'p',textContent:'Copiar',onclick:function(){copiaTexto(x.texto)}});b.setAttribute('aria-label','Copiar '+x.nome);
     return el('article',{className:'t'},[el('div',{},[el('small',{textContent:x.nome}),el('p',{textContent:x.texto})]),b])}
   async function abre(){
     $('porta').hidden=true;$('tudo').hidden=false;
     try{
       var r=await fetch(B+'lista.json',{cache:'no-cache'});if(!r.ok)throw 0;
-      (await r.json()).forEach(function(g){
-        $('tudo').append(el('section',{},[el('h2',{textContent:g.grupo}),el('div',{className:g.itens[0].texto?'gt':g.itens[0].fotos?'':'g'},g.itens.map(function(x){
+      $('tudo').append(el('nav',{id:'ir'}));(await r.json()).forEach(function(g,n){
+        var id='g'+n;$('ir').append(el('a',{className:'b',href:'#'+id,textContent:g.grupo}));$('tudo').append(el('section',{id:id},[el('h2',{textContent:g.grupo}),el('div',{className:g.itens[0].texto?'gt':g.itens[0].fotos?'':'g'},g.itens.map(function(x){
           if(x.texto)return cartaoTexto(x);if(x.fotos)return cartaoPost(x);
           var bt=[el('button',{className:'p',textContent:'Salvar',onclick:function(){salvar(x.arq)}}),el('button',{textContent:'Copiar',onclick:function(){copiar(x.arq)}})];
           bt[0].setAttribute('aria-label','Salvar '+x.nome);bt[1].setAttribute('aria-label','Copiar '+x.nome);
